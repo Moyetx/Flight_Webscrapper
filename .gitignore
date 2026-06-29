@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local data
+*.db
+*.sqlite3
+data/
+flight_bot.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log

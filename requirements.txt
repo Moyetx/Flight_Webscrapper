@@ -1,0 +1,11 @@
+# Telegram bot framework
+python-telegram-bot[job-queue]==21.6
+
+# Flight scraping (scrapes Google Flights)
+fast-flights==2.2
+
+# Scheduling recurring flight watches
+APScheduler==3.10.4
+
+# Environment variable management
+python-dotenv==1.0.1
